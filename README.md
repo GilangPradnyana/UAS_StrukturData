@@ -208,3 +208,4 @@ Project ini telah berhasil mengimplementasikan konsep Graph sebagai dasar sebuah
 - Screenshot aplikasi
 - Video Demo (link)
 - Link GitHub Repository
+- link Canva : https://canva.link/3dtfa1y8er5yqtl
